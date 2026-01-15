@@ -40,30 +40,29 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `#2`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+This survey is designed to collect feedback from eligible voters on party and party leader favourability. It also collects similar information for the leading opposing party and party leader.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+This survey targets eligible Canadian voters (18+ citizens) by using digital ads to sample Canadian social media users. Sampling units and observational units are both the individuals in the target population.
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1. Are you eligible to vote in the upcoming federal election? (Yes/No/Unsure)
+2. Which party do you plan on voting for in the election? (Party A/Party B/Party C/Party D/Other/Undecided)
+3. Which topic is the most important to you in this election? (Economy/Housing/Environment/Foreign Policy/Other (Please write))
+4. Which party's policies do you support the most? (Party A/Party B/Party C/Party D/Other (Please write)/Undecided)
+5. Which party's leader would be the best prime minister? (Leader A/Leader B/Leader C/Leader D/Other (Please write))
+6. Which party leader would best handle the Economy? (Leader A/Leader B)
+7. Which party leader would best handle Housing? (Leader A/Leader B)
+8. Which party leader would best handle the Environment? (Leader A/Leader B)
+9. Which party leader would best handle Foreign Policy? (Leader A/Leader B)
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +70,33 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type
+    Stratified sampling
+2. Sample size
+    50,000 units
+3. Target population
+    All persons 15 years of age and older living in the ten provinces of Canada.
+4. Sampling frame
+    Landline and cellular telephone numbers from the Census and various administrative sources with Statistics Canada's dwelling frame
+5. Survey mode(s) 
+    Questionnaire
+6. Timeline
+    2018-09-04 to 2018-12-28
+7. Response rate
+    41.9%
+8. Weights
+    Estimations were weighted by the number of individuals represented by a respondent and other characteristics. Bootstrap weights were also created.
+9. Data processing
+    Processing used the SSPE set of generalized processing steps and utilities.
+10. Cleaning, imputation, etc
+    The CATI system principally edited the flow of the questionnaire and identified out of range values. Except in a few cases, all imputations were made using donor records selected through a nine step score function. 
+11. Sources of error.
+    Imperfect coverage and non-response
+12. Limitations, known biases, etc
+    Non-response bias
+13. Link to documentation and any additional sources used
+    https://www150.statcan.gc.ca/n1/en/catalogue/45250011
+    https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234
 ```
 
 ## Rubric
